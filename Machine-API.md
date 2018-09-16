@@ -58,3 +58,54 @@ Open issues:
  * How should a pin object be obtained?
  * How should PWM be stopped?
  * This assumes that PWM, ADC etc. all use the same system for configuring as input or output. Is this true on all platforms?
+
+## UART
+
+The UART interface implements `io.Reader` and `io.Writer`. Apart from that, it also implements `ReadByte()` and `WriteByte()` as implemented in package "bufio".
+
+This is the interface it should implement:
+
+```go
+
+// UART configuration. Some fields may be unavailable on some platforms.
+type UARTConfig struct {
+    Baudrate uint32
+    RX       Pin
+    TX       Pin
+    RTS      Pin
+    CTS      Pin
+}
+
+// Not a real exported type.
+// Operations may not always return an error when something goes wrong.
+type UARTInterface interface {
+    Configure(UARTConfig)
+    io.ReadWriter
+    ReadByte() (byte, error) // like bufio.Reader
+    WriteByte(c byte) error  // like bufio.Writer
+}
+```
+
+Not all platforms support all configuration options. In particular, this is also a valid `UARTConfig` struct:
+
+```go
+type UARTConfig struct {
+    Baudrate uint32 // the only required field
+}
+```
+
+Currently the UART implements the "standard" configuration, which is 8 bits per byte, one stop bit, and no parity. More fields may be added in the future, but something like `UARTConfig{Baudrate: 115200}` must continue to work.
+
+Specific instances are normally accessed as a global variable and have type `machine.UART`. Pseudocode for the "machine" module:
+
+```go
+var (
+    UART0 = UART{...} // possibly with pins configured for the board
+)
+
+type UART struct {
+    // Implementation defined. Probably one of:
+    //  - empty, if there is only one UART on the given system
+    //  - single field that is a pointer to the memory-mapped peripheral
+}
+```
