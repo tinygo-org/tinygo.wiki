@@ -1,5 +1,7 @@
 There should be a clearly documented API for peripherals in TinyGo. Here is an initial attempt.
 
+Tracking issue (for comments): [issue 9](https://github.com/aykevl/tinygo/issues/9)
+
 For reference:
   * The [MicroPython hardware API](https://github.com/micropython/micropython/wiki/Hardware-API)
 
