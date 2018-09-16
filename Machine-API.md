@@ -40,6 +40,9 @@ func (p Pin) Get() bool
 // Enables PWM with the given duty cycle. Pin must be configured as output pin.
 func (p Pin) SetPWM(dutycycle uint16)
 
+// Sets the frequency for this PWM. This may be a no-op on some platforms.
+func (p Pin) SetPWMFrequency(...)
+
 // Reads a number from the ADC. Pin must be configured as input pin.
 func (p Pin) ReadADC() uint16
 ```
