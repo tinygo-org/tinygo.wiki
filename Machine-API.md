@@ -25,6 +25,9 @@ type PinConfig struct {
     Mode PinMode
 }
 
+// Initialize PWM on platforms that need such a thing.
+func InitPWM()
+
 // Configures pin mode and possibly other settings.
 func (p Pin) Configure(config PinConfig)
 
@@ -44,3 +47,9 @@ func (p Pin) ReadADC() uint16
 PWM uses a 16-bits number for the duty cycle where 0 means 0% and 0xffff means 100% (so that for example 0xc000 means 75% on). This is a 16 bits number so that the most precision can be reached on all platforms and PWM peripherals that implement less bits can simply ignore the lower bits (for example, use `dutycycle / 256` for an 8-bits PWM).
 
 ADC uses a 16-bits number for the same reason, and is also 0 for the lowest possible output and 0xffff for the highest possible output. This means that an ADC that is not 16 bits must scale the output to fit 16 bits (for example, a 12 bits PWM must multiply the output by 16).
+
+Open issues:
+
+ * How should a pin object be obtained?
+ * How should PWM be stopped?
+ * This assumes that PWM, ADC etc. all use the same system for configuring as input or output. Is this true on all platforms?
