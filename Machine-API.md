@@ -100,7 +100,7 @@ Specific instances are normally accessed as a global variable and have type `mac
 
 ```go
 var (
-    UART0 = UART{...} // possibly with pins configured for the board
+    UART0 = &UART{...} // possibly with pins configured for the board
 )
 
 type UART struct {
