@@ -59,6 +59,29 @@ Open issues:
  * How should PWM be stopped?
  * This assumes that PWM, ADC etc. all use the same system for configuring as input or output. Is this true on all platforms?
 
+## I2C
+
+```go
+// All fields are optional and may be left out on a particular platform.
+type I2CConfig struct {
+    SCL       Pin
+    SDA       Pin
+    Frequency ... // which type?
+}
+
+var I2C0 = ... // implementation defined
+
+type I2C interface {
+    Configure(I2CConfig)
+    Start()
+    Stop()
+    WriteTo(address uint8, data []byte)
+    ReadFrom(address uint8, data []byte)
+    WriteByte(data byte)
+    ReadByte(data byte)
+}
+```
+
 ## UART
 
 The UART interface implements `io.Reader` and `io.Writer`. Apart from that, it also implements `ReadByte()` and `WriteByte()` as implemented in package "bufio".
