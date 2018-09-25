@@ -78,7 +78,7 @@ type I2C interface {
     WriteTo(address uint8, data []byte)
     ReadFrom(address uint8, data []byte)
     WriteByte(data byte)
-    ReadByte(data byte)
+    ReadByte() byte
 }
 ```
 
