@@ -13,3 +13,13 @@ Here are roughly the required steps:
 * Try running multiple goroutines at the same time in different threads - of course this should also be an option to not increase code size when not needed
 
 In any case, the fact that some programs can run goroutines in parallel should not increase code size in single-threaded builds.
+
+## REPL
+
+With a compiler based on LLVM in place, it should be possible to build a REPL with JIT compilation. This at least requires support for separate compilation as packages can be imported dynamically: no whole-program assumptions may be made.
+
+Depending on the implementation, such a REPL may even be able to work on a microcontroller, with some limitations.
+
+## Garbage collection
+
+Very important, but a lot of work. Especially a GC for WebAssembly will be difficult as WebAssembly doesn't expose the raw stack.
