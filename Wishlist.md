@@ -34,3 +34,7 @@ It would be useful to be able to log when certain undesirable things happen or c
   * Missed bounds check elimination
   * Recursion (unbounded stack growth)
   * Calling function pointers that cannot be resolved at compile time (unknown stack growth)
+
+## Rust interoperability
+
+Rust has a strong community for the [embedded](https://github.com/rust-embedded) and [WebAssembly](https://hacks.mozilla.org/2018/03/making-webassembly-better-for-rust-for-all-languages/) worlds - exactly where TinyGo also works really well. It would be nice to glue them together, so Go code can import Rust crates as packages and Rust can import Go packages as if they were crates.
