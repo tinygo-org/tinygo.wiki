@@ -23,3 +23,14 @@ Depending on the implementation, such a REPL may even be able to work on a micro
 ## Garbage collection
 
 Very important, but a lot of work. Especially a GC for WebAssembly will be difficult as WebAssembly doesn't expose the raw stack.
+
+Also consider adding a `//go:nogc` pragma that ensures at compile time that a given function does no heap allocation (for example, in interrupt handlers or in the main loop of a program).
+
+## Improved diagnostics
+
+It would be useful to be able to log when certain undesirable things happen or cannot be optimized away, including the exact source location. For example in the following cases:
+
+  * Heap allocation
+  * Missed bounds check elimination
+  * Recursion (unbounded stack growth)
+  * Calling function pointers that cannot be resolved at compile time (unknown stack growth)
