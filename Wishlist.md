@@ -2,6 +2,8 @@ Some wishlist items, from "critical in most applications" to "nice to have". In 
 
 ## Parallelism
 
+There is already support for goroutines, but they cannot run at the same time at the moment.
+
 It is possible, but not really on the roadmap. Multithreading is very hard to get right: both the runtime and packages like sync need to be aware of it. They currently are not.
 
 Here are roughly the required steps:
