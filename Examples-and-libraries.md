@@ -8,4 +8,5 @@ Projects:
 Libraries:
 
  - [fixpoint](https://github.com/aykevl/fixpoint): fixed-point 3D arithmetic
+ - [ledsgo](https://godoc.org/github.com/aykevl/ledsgo): fixed-point LED animations
  - [tinygo-drivers](https://github.com/aykevl/tinygo-drivers): collection of drivers
