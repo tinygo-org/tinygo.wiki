@@ -61,24 +61,22 @@ Open issues:
 
 ## I2C
 
+The I2C interface allows for sending/receiving data from the I2C buses on any particular hardware device. The only 2 required methods are `Configure()` and `Tx()`, but any given hardware device can add additional low-level functions depending on the implementation details for the platform.
+
 ```go
 // All fields are optional and may be left out on a particular platform.
 type I2CConfig struct {
-    SCL       Pin
-    SDA       Pin
-    Frequency ... // which type?
+	Frequency uint32
+	SCL       uint8
+	SDA       uint8
 }
 
 var I2C0 = ... // implementation defined
 
+// Not a real exported type, just here to serve as example.
 type I2C interface {
     Configure(I2CConfig)
-    Start()
-    Stop()
-    WriteTo(address uint8, data []byte)
-    ReadFrom(address uint8, data []byte)
-    WriteByte(data byte)
-    ReadByte() byte
+    Tx(addr uint16, w, r []byte) error
 }
 ```
 
