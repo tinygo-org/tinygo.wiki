@@ -80,6 +80,13 @@ type I2C interface {
 }
 ```
 
+There are some convenience methods for I2C register reading/writing that are already implemented and add themselves to the I2C interface, as long as the target board supports the required methods specified above:
+
+```go
+WriteRegister(address uint8, register uint8, data []byte) error
+ReadRegister(address uint8, register uint8, data []byte) error
+```
+
 ## UART
 
 The UART interface implements `io.Reader` and `io.Writer`. Apart from that, it also implements `ReadByte()` and `WriteByte()` as implemented in package "bufio".
