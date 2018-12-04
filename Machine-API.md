@@ -86,6 +86,35 @@ There are some convenience methods for I2C register reading/writing that are alr
 WriteRegister(address uint8, register uint8, data []byte) error
 ReadRegister(address uint8, register uint8, data []byte) error
 ```
+## SPI
+
+The SPI interface allows for synchronous write/reading of data from the SPI buses on any particular hardware device. The only 2 required methods are `Configure()` and `Transfer()`, but any given hardware device can add additional low-level functions depending on the implementation details for the platform.
+
+```go
+// All fields are optional and may be left out on a particular platform.
+type SPIConfig struct {
+	Frequency uint32
+	SCK       uint8
+	MOSI      uint8
+	MISO      uint8
+	LSBFirst  bool
+	Mode      uint8
+}
+
+var SPI0 = ... // implementation defined
+
+// Not a real exported type, just here to serve as example.
+type SPI interface {
+    Configure(SPIConfig)
+    Transfer(w, r byte) error
+}
+```
+
+There is a convenience method for typical SPI operation that is already implemented and adds itself to the SPI interface, as long as the target board supports the required methods specified above:
+
+```go
+Tx(w, r []byte) error
+```
 
 ## UART
 
