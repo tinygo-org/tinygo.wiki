@@ -28,7 +28,7 @@ The central part of reflection is of course determining what type any given inte
 
 This is one possible implementation strategy for reflection:
 
-  * The type code is broken up into a type kind and a more specific type. The lowest 5 bits are for the type kind as 5 bits are enough to identify the 25 different type kinds. The upper bits (27 bits on a 32-bit CPU) are used to uniquely identify a particular type within a type kind.
+  * The type code (which is a uintptr and is part of an interface) is broken up into a type kind and a more specific type. The lowest 5 bits are for the type kind as 5 bits are enough to identify the 25 different type kinds. The upper bits (27 bits on a 32-bit CPU) are used to uniquely identify a particular type within a type kind.
   * All named types are perhaps considered a type kind in this system, so that the upper 27 bits contain the real type kind and the rest of the type ID of this type, leaving 22 bits for the specific type.
   * Perhaps the number of bits for the type kind can be reduced to use less bits when few type kinds are in use. If less than 16 are in use, only 4 bits need to be used. However, such a thing introduces more complications and may not save that much in practice.
   * Some types like channels, pointers and slices could be stored in the same way. Bit 0..4 store the fact that they are a channel (etc.), bit 5..31 store the type ID of the thing they contain. So for example a channel sending integer pointers (`chan *int`) would have bit 0..4 set to the type kind of channel, bit 5..9 would be set to the type kind of pointer, and the rest is zero because this is a plain integer.  
