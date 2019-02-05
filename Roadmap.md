@@ -19,6 +19,8 @@ Not all features from `gc` are supported. If you want to add support for more fe
 
 ## Reflection
 
+**Note:** this information is outdated. Initial reflection support has been merged in [#104](https://github.com/tinygo-org/tinygo/pull/104).
+
 Reflection is huge. Most likely this will need to be broken into smaller steps because doing it all at once is just too big.
 Reflection is intimately related to interface support, which you can read about [in this blog post](https://aykevl.nl/2018/12/tinygo-interface).
 
