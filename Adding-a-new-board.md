@@ -17,8 +17,7 @@ First make sure the particular chip and chip family is supported, see below.
 
 Adding a new board is relatively easy. You will need:
 
-  * A new target description in .json format. It is probably easiest to copy an existing description from the same chip and adjust it to your needs.  
-    TODO: make it possible to inherit these definitions from a base .json file to avoid duplication.
+  * A new target description in .json format. It is easiest to copy an existing description from a board with the same chip and adjust it to your needs. The things that will need to be modified are at least the build tags, and likely the `flash` property as well if the board is flashed in a different way. The properties `ocd-daemon` and `gdb-initial-cmds` are necessary for on-chip debugging, remove these if you can't test this to avoid confusion.
   * Some definitions in `src/machine/board_<boardname>.go`. See the existing board definitions (close to the board you're adding support for) to see what needs to be added. This mostly concerns pin layout and sometimes CPU speed (for chips with varying CPU speeds like most AVRs).
 
 ## Adding a new chip
