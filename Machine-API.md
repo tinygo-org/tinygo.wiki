@@ -185,13 +185,11 @@ type I2SConfig struct {
 // var I2S0 = ... // implementation defined
 
 // Not a real exported type, just here to serve as example.
-// Supports the io.ReadWriteCloser interface
+// Supports the io.ReadWriteCloser interface.
 type I2SReadWriteCloser interface {
     Configure(I2SConfig)
-    Read(p []byte) (n int, err error)
-    Write(p []byte) (n int, err error)
-    ReadByte() (byte, error)
-    WriteByte(c byte) error
+    Read(p []uint32) (n int, err error)
+    Write(p []uint32) (n int, err error)
     Close() error
 }
 ```
