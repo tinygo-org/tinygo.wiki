@@ -169,7 +169,7 @@ type UART struct {
 
 ## I2S
 
-I2S is for audio communication between chips. The I2S interface implements `io.Reader`, `io.Writer`, and `io.Closer`. It also implements `ReadByte()` and `WriteByte()` as defined in package "bufio".
+I2S is for audio communication between chips. The I2S interface implements `io.Reader`, `io.Writer`, and `io.Closer`.
 
 ```go
 // All fields are optional and may be left out on a particular platform.
