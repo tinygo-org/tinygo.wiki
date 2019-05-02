@@ -166,3 +166,30 @@ type UART struct {
     //  - single field that is a pointer to the memory-mapped peripheral
 }
 ```
+
+## I2S
+
+I2S is for audio communication between chips. The I2S interface implements `io.Reader`, `io.Writer`, and `io.Closer`. It also implements `ReadByte()` and `WriteByte()` as defined in package "bufio".
+
+```go
+// All fields are optional and may be left out on a particular platform.
+type I2SConfig struct {
+	Mode              I2SMode
+	Standard          I2SStandard
+	ClockSource       I2SClockSource
+	DataFormat        I2SDataFormat
+	AudioFrequency    uint16
+	MasterClockOutput bool
+}
+
+// var I2S0 = ... // implementation defined
+
+// Not a real exported type, just here to serve as example.
+// Supports the io.ReadWriteCloser interface
+type I2SReadWriteCloser interface {
+    Configure(I2SConfig)
+    Read(p []byte) (n int, err error)
+    Write(p []byte) (n int, err error)
+    Close() error
+}
+```
