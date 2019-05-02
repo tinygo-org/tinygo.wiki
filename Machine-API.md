@@ -190,6 +190,8 @@ type I2SReadWriteCloser interface {
     Configure(I2SConfig)
     Read(p []byte) (n int, err error)
     Write(p []byte) (n int, err error)
+    ReadByte() (byte, error)
+    WriteByte(c byte) error
     Close() error
 }
 ```
