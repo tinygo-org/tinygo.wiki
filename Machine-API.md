@@ -172,14 +172,17 @@ type UART struct {
 I2S is for audio communication between chips. The I2S interface implements `io.Reader`, `io.Writer`, and `io.Closer`.
 
 ```go
-// All fields are optional and may be left out on a particular platform.
+// All fields are optional and may not be required or used on a particular platform.
 type I2SConfig struct {
-	Mode              I2SMode
-	Standard          I2SStandard
-	ClockSource       I2SClockSource
-	DataFormat        I2SDataFormat
-	AudioFrequency    uint16
-	MasterClockOutput bool
+    SCK               uint8
+    WS                uint8
+    SD                uint8
+    Mode              I2SMode
+    Standard          I2SStandard
+    ClockSource       I2SClockSource
+    DataFormat        I2SDataFormat
+    AudioFrequency    uint32
+    MasterClockOutput bool
 }
 
 // var I2S0 = ... // implementation defined
