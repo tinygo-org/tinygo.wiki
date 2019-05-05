@@ -4,9 +4,13 @@ Also, look at the sidebar for some random notes on TinyGo.
 
 ---
 
-## Reference material for new TinyGo developers
+# Reference material for new TinyGo developers
 
-### Intermediate Representation (IR)
+## Intro
 * [LLVM from a Go perspective](https://aykevl.nl/2019/04/llvm-from-go)
 * [An introduction to LLVM in Go](https://blog.felixangell.com/an-introduction-to-llvm-in-go)
+
+### LLVM
+
 * [Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/) ([source](https://github.com/f0rki/mapping-high-level-constructs-to-llvm-ir))
+* [LLVM Language Reference Manual](https://llvm.org/docs/LangRef.html)
