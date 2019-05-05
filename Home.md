@@ -19,4 +19,5 @@ Also, look at the sidebar for some random notes on TinyGo.
 
 # Related projects
 
+* [go-llvm docs](https://godoc.org/llvm.org/llvm/bindings/go/llvm) - Docs for the official LLVM bindings for Go
 * https://github.com/llir/llvm - Library for interacting with LLVM IR in pure Go
