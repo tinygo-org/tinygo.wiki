@@ -48,6 +48,7 @@ drwxrwxr-x. 6 jc jc    125 May  6 18:50 ..
 * [Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/) ([source](https://github.com/f0rki/mapping-high-level-constructs-to-llvm-ir))
 * [LLVM Programmers Manual](https://llvm.org/docs/ProgrammersManual.html)
 * [LLVM Language Reference Manual](https://llvm.org/docs/LangRef.html)
+* [LLVM for Grad Students](http://www.cs.cornell.edu/~asampson/blog/llvm.html) - Some useful intro pieces in here, though it has a different focus
 
 ---
 
