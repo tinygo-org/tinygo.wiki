@@ -14,7 +14,7 @@ Also, look at the sidebar for some random notes on TinyGo.
 
 * http://en.wikipedia.org/wiki/Static_single_assignment_form - A good intro to SSA in general
 * [Online Go SSA viewer](https://golang-ssaview.herokuapp.com) - Paste Go code in the left pane, shows the Go SSA on the right
-* [Go SSA documentation](https://golang.org/pkg/cmd/compile/internal/ssa)
+* [Go SSA documentation](https://godoc.org/golang.org/x/tools/go/ssa)
 
 ### LLVM
 
