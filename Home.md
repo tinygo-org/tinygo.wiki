@@ -14,6 +14,7 @@ Also, look at the sidebar for some random notes on TinyGo.
 
 * [What each of the LLVM command line tools do](http://llvm.org/docs/CommandGuide/)
 * [Mapping High Level Constructs to LLVM IR](https://mapping-high-level-constructs-to-llvm-ir.readthedocs.io/en/latest/) ([source](https://github.com/f0rki/mapping-high-level-constructs-to-llvm-ir))
+* [LLVM Programmers Manual](https://llvm.org/docs/ProgrammersManual.html)
 * [LLVM Language Reference Manual](https://llvm.org/docs/LangRef.html)
 
 ---
