@@ -9,6 +9,7 @@ Also, look at the sidebar for some random notes on TinyGo.
 ## Intro
 * [LLVM from a Go perspective](https://aykevl.nl/2019/04/llvm-from-go)
 * [An introduction to LLVM in Go](https://blog.felixangell.com/an-introduction-to-llvm-in-go)
+* [GopherAcademy: LLVM IR and Go ](https://blog.gopheracademy.com/advent-2018/llvm-ir-and-go)
 
 ## General
 * [How a Go Program Compiles down to Machine Code](https://getstream.io/blog/how-a-go-program-compiles-down-to-machine-code) - Good overview how the mainline Go compiler operates
