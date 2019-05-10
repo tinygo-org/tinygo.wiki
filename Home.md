@@ -54,6 +54,7 @@ drwxrwxr-x. 6 jc jc    125 May  6 18:50 ..
 * [LLVM Language Reference Manual](https://llvm.org/docs/LangRef.html)
 * [LLVM for Grad Students](http://www.cs.cornell.edu/~asampson/blog/llvm.html) - Some useful intro pieces in here, though it has a different focus
 * [Quick into to using LLVM Bugpoint](https://logan.tw/posts/2014/11/26/llvm-bugpoint/) - Useful for reducing test cases when LLVM crashes on a .ll or .bc file
+* [How to submit an LLVM bug](http://llvm.org/docs/HowToSubmitABug.html)
 ---
 
 # Related projects
