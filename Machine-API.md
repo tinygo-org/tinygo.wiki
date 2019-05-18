@@ -126,7 +126,7 @@ This is the interface it should implement:
 
 // UART configuration. Some fields may be unavailable on some platforms.
 type UARTConfig struct {
-    Baudrate uint32
+    BaudRate uint32
     RX       Pin
     TX       Pin
     RTS      Pin
@@ -147,11 +147,11 @@ Not all platforms support all configuration options. In particular, this is also
 
 ```go
 type UARTConfig struct {
-    Baudrate uint32 // the only required field
+    BaudRate uint32 // the only required field
 }
 ```
 
-Currently the UART implements the "standard" configuration, which is 8 bits per byte, one stop bit, and no parity. More fields may be added in the future, but something like `UARTConfig{Baudrate: 115200}` must continue to work.
+Currently the UART implements the "standard" configuration, which is 8 bits per byte, one stop bit, and no parity. More fields may be added in the future, but something like `UARTConfig{BaudRate: 115200}` must continue to work.
 
 Specific instances are normally accessed as a global variable and have type `machine.UART`. Pseudocode for the "machine" module:
 
