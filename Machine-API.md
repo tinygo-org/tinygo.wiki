@@ -16,8 +16,8 @@ type PinMode ... // type depends on the platform
 
 const (
     // values depend on the platform
-    PIN_OUTPUT PinMode = ...
-    PIN_INPUT  PinMode = ...
+    PinOutput PinMode = ...
+    PinInput  PinMode = ...
 )
 
 // Pin configuration. More fields may be added in the future, but the zero
@@ -67,8 +67,8 @@ The I2C interface allows for sending/receiving data from the I2C buses on any pa
 // All fields are optional and may be left out on a particular platform.
 type I2CConfig struct {
 	Frequency uint32
-	SCL       uint8
-	SDA       uint8
+	SCL       Pin
+	SDA       Pin
 }
 
 var I2C0 = ... // implementation defined
@@ -94,9 +94,9 @@ The SPI interface allows for synchronous write/reading of data from the SPI buse
 // All fields are optional and may be left out on a particular platform.
 type SPIConfig struct {
 	Frequency uint32
-	SCK       uint8
-	MOSI      uint8
-	MISO      uint8
+	SCK       Pin
+	MOSI      Pin
+	MISO      Pin
 	LSBFirst  bool
 	Mode      uint8
 }
@@ -174,9 +174,9 @@ I2S is for audio communication between chips. The I2S interface implements `io.R
 ```go
 // All fields are optional and may not be required or used on a particular platform.
 type I2SConfig struct {
-    SCK               uint8
-    WS                uint8
-    SD                uint8
+    SCK               Pin
+    WS                Pin
+    SD                Pin
     Mode              I2SMode
     Standard          I2SStandard
     ClockSource       I2SClockSource
