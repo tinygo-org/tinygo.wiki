@@ -1,6 +1,7 @@
 We tinyGoers seem to have a range of development H/W and target boards. Here’s a place to share who has what. Please add your info and help other tinyGoers get up and running. 
 Suggested template is below; please top post your entries.
 
+When I enter text, e.g. a line of equals signs, why does this Wiki "helpfully" and silently ignore that -- even enclosed in <text> tags?????
 ====
 
 SlackName:
