@@ -46,10 +46,11 @@ Adding a new architecture can be challenging and requires support from LLVM (thi
   * A new backend will likely also require a new linker script. There are some conventions used in TinyGo which may be useful to follow, and also some conventions used by the architecture which are also useful to follow. One place where TinyGo deviates from the common memory layout is that it places the stack at lower memory addresses and makes it a fixed size, at least for Cortex-M device [to support zero-cost stack overflow checking](https://blog.japaric.io/stack-overflow-protection/).
   * Once a proper garbage collector is in place, a new architecture will require support from this garbage collector. It depends on the architecture how difficult this is.
 
-Supported architectures as of October 2018:
+Supported architectures as of July 2019:
 
   * Most desktop systems
   * Cortex-M
+  * RISC-V
   * WebAssembly
   * AVR (as used in the Arduino Uno). But note that the AVR backend is still considered experimental and is known to have bugs. It certainly produces suboptimal code.
 
