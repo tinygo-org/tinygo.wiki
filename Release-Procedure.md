@@ -1,0 +1,13 @@
+This is a checklist for how to perform a release of TinyGo.
+
+- [ ] Update CHANGELOG.md
+- [ ] Update version
+- [ ] Create tagged release
+- [ ] Merge to `master` branch
+- [ ] Upload binaries for 64-bit Linux and Darwin
+- [ ] Upload DEB file
+- [ ] Update Homebrew recipe https://github.com/tinygo-org/homebrew-tools
+- [ ] Update Docker container for release build https://github.com/tinygo-org/docker
+- [ ] Build ARM binary
+- [ ] Upload ARM binary
+- [ ] Upload ARM DEB file
