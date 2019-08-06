@@ -11,3 +11,5 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Build ARM binary
 - [ ] Upload ARM binary
 - [ ] Upload ARM DEB file
+- [ ] Update installation links in the documentation
+- [ ] Update documentation to match the latest release following the changelog
