@@ -3,7 +3,7 @@
 Here are a few pain points of the Go language and standard library for TinyGo. More details below.
 
 * **[high]** The Go standard library is closely coupled with the runtime. This is very problematic, because it forces numerous hacks and workarounds to be able to use standard library packages from Go code.
-* **[high]** No support for a non-OS (baremetal) GOOS. It would be great to have GOOS=noos (or similar) that requires manual implementation of system calls (perhaps reusing the POSIX libc interface). This is worked around by using js/wasm as GOOS/GOARCH.
+* **[high]** No support for a non-OS (baremetal) GOOS. It would be great to have GOOS=noos (or similar) that requires manual implementation of system calls (perhaps reusing the POSIX libc interface). This is worked around by using linux/arm as GOOS/GOARCH, even on bare-metal systems.
 * **[med-high]** Package initialization order forces sequential initialization of globals. This has been worked around with a partial evaluator, which works surprisingly well but cannot be entirely complete.
 * **[medium]** No support for volatile variables. This has been worked around with compiler pragma's (`//go:volatile`), but some sort of language support would be useful. Volatile variables are commonly used to directly access memory mapped peripherals.
 * **[low]** No support for bitfields. It would be useful to be able to split up a struct field into multiple pieces like in C, to reduce memory consumption and because some memory-mapped I/O is much easier to implement with this.
