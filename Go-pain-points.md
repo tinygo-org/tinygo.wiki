@@ -4,10 +4,10 @@ Here are a few pain points of the Go language and standard library for TinyGo. M
 
 * **[high]** The Go standard library is closely coupled with the runtime. This is very problematic, because it forces numerous hacks and workarounds to be able to use standard library packages from Go code.
 * **[high]** No support for a non-OS (baremetal) GOOS. It would be great to have GOOS=noos (or similar) that requires manual implementation of system calls (perhaps reusing the POSIX libc interface). This is worked around by using linux/arm as GOOS/GOARCH, even on bare-metal systems.
-* **[med-high]** Package initialization order forces sequential initialization of globals. This has been worked around with a partial evaluator, which works surprisingly well but cannot be entirely complete.
-* **[medium]** No support for volatile variables. This has been worked around with compiler pragma's (`//go:volatile`), but some sort of language support would be useful. Volatile variables are commonly used to directly access memory mapped peripherals.
-* **[low]** No support for bitfields. It would be useful to be able to split up a struct field into multiple pieces like in C, to reduce memory consumption and because some memory-mapped I/O is much easier to implement with this.
-* **[low]** No support for binary numbers. Bit twiddling is very common in embedded software. It would be useful to be able to write constant numbers with a `0b` prefix like in Python, for example `0b11001010` (`0xca`).
+* **[med-high]** Package initialization order forces sequential initialization of globals. This has been worked around with a [partial evaluator](https://github.com/tinygo-org/tinygo/tree/master/interp), which works surprisingly well but cannot be entirely complete.
+* **[medium]** No support for volatile variables. This has been worked around by defining a new `"runtime/volatile"` package that is implemented directly in the compiler. Volatile variables are commonly used to directly access memory mapped peripherals.
+* **[low]** No support for bitfields. It would be useful to be able to split up a struct field into multiple pieces like in C, to reduce memory consumption and because some memory-mapped I/O is much easier to implement with this. Also, it makes supporting this in CGo much easier.
+* ~**[low]** No support for binary numbers. Bit twiddling is very common in embedded software. It would be useful to be able to write constant numbers with a `0b` prefix like in Python, for example `0b11001010` (`0xca`).~ This has been [implemented in Go 1.13](https://tip.golang.org/doc/go1.13#language).
 
 ## Standard library
 
