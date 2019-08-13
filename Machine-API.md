@@ -196,3 +196,26 @@ type I2SReadWriteCloser interface {
     Close() error
 }
 ```
+
+## DAC
+
+DAC is for using a Digital to Analog Converter. The DAC interface implements `io.Writer`, and `io.Closer`.
+
+```go
+// All fields are optional and may not be required or used on a particular platform.
+type DACConfig struct {
+    // TBD
+}
+
+// var DAC0 = ... // implementation defined
+// var DAC1 = ...
+
+// Not a real exported type, just here to serve as example.
+// Supports the io.WriteCloser interface.
+type DACWriteCloser interface {
+    Configure(DACConfig)
+    WriteByte(b byte) error
+    Write(p []uint32) (n int, err error)
+    Close() error
+}
+```
