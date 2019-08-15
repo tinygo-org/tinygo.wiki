@@ -27,7 +27,7 @@ type ScanResult struct {
     // ...
 }
 
-func (b *Bluetooth) Scan(callback func(*ScanResult) error {}
+func (b *Bluetooth) Scan(callback func(*ScanResult)) error {}
 
 func (b *Bluetooth) StopScan() error {}
 ```
