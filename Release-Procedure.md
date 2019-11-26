@@ -13,7 +13,7 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Upload ARM binary
 - [ ] Upload ARM DEB file
 - [ ] Update TinyGo Playground https://github.com/tinygo-org/playground
-- [ ] Update Fedora package repo https://apps.fedoraproject.org/packages/tinygo
+- [ ] Update Fedora package repo https://apps.fedoraproject.org/packages/tinygo update or message @QuLogic
 - [ ] Update installation links in the documentation
 - [ ] Update documentation to match the latest release following the changelog
-- [ ] Update or message @johanbrandhorst to update https://aur.archlinux.org/packages/tinygo-bin/
+- [ ] Update Arch package update or message @johanbrandhorst for https://aur.archlinux.org/packages/tinygo-bin/
