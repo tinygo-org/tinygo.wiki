@@ -6,7 +6,7 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Create draft release using Github UI
 - [ ] Upload binaries for 64-bit Linux and Darwin
 - [ ] Upload DEB file
-- [ ] Publish draft release using Github UI
+- [ ] Publish release using Github UI
 - [ ] Update Homebrew recipe https://github.com/tinygo-org/homebrew-tools
 - [ ] Update Docker container for release build https://github.com/tinygo-org/docker
 - [ ] After merging ^, wait for build to finish on https://cloud.docker.com/u/tinygo/repository/docker/tinygo/tinygo, pull the new build, tag it with the latest release, and push back up
