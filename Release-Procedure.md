@@ -19,3 +19,5 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Update installation links in the documentation
 - [ ] Update documentation to match the latest release following the changelog
 - [ ] Update Arch package update or message @johanbrandhorst for https://aur.archlinux.org/packages/tinygo-bin/
+- After the release
+    - [ ] Update goenv/version.go
