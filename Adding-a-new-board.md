@@ -59,7 +59,7 @@ Before (or after) making a PR for a board, please check that it is as small as p
 
 You may have noticed that TinyGo uses a lot more build tags than is common for Go. For example, Arduino Uno uses the following build tags: `arduino`, `atmega328p`, `atmega`, `avr5`, `avr`, `baremetal`, `arm`, `linux`. Why so many? And what does linux/arm have to do with it? It's mostly to support the large variation in microcontrollers. Let's break them down:
 
-  * `arduino`: this is the board name. Actually, it's the Arduino Uno so `arduino` is a slightly wrong name because there are other Arduino boards like the [Arduino Zero](https://store.arduino.cc/genuino-zero) with a completely different architecture. But when talking about Arduino most people actually refer to the Arduino Uno so that's why it is this name.
+  * `arduino`: this is the board name. Actually, it's the Arduino Uno so `arduino` is a slightly wrong name because there are other Arduino boards like the [Arduino Zero](https://store.arduino.cc/arduino-zero) with a completely different architecture. But when talking about Arduino most people actually refer to the Arduino Uno so that's why it is this name.
   * `atmega328p` is the chip used in the Arduino Uno, the common [ATmega328p](https://www.microchip.com/wwwproducts/en/ATmega328P).
   * `atmega` is the chip family. There is also the `attiny`, for example, but it isn't (yet) supported by TinyGo.
   * `avr5` is the AVR sub-family of [many families](https://gcc.gnu.org/onlinedocs/gcc/AVR-Options.html).
