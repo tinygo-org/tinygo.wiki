@@ -1,5 +1,7 @@
 ST Micro offers a lot of micro-controllers in it's STM32 product range.  Adding support for a new STM32 MCU can be a bit involved, especially if ST Micro's SVD file is incomplete for that particular processor.
 
+Be sure to also read this generic guidance on adding a new target to Tinygo: https://github.com/tinygo-org/tinygo/wiki/Adding-a-new-board
+
 # Background (thanks Rust embedded!)
 
 ARM MCU vendors supply SVD files that describe a lot of the details of their processors - registers, flags, memory locations, etc.  To support ARM MCUs, Tinygo parses those files to generate Go source equivalent to the SVD files (this is what happens when you run `make gen-device` or `make gen-device-stm32` in Tinygo).  Unfortunately, the quality of the vendor SVD files is typically quite poor, with many discrepancies between the SVD files and the datasheets and the physical hardware.  The SVD files supplied by ST Micro are no exception.
