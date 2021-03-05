@@ -2,8 +2,8 @@ This is a checklist for how to perform a release of TinyGo.
 
 - [ ] Update CHANGELOG.md
 - [ ] Update version
-- [ ] Merge to `release` branch
 - [ ] Create draft release using Github UI
+- [ ] Merge to `release` branch using Github UI
 - [ ] Upload binaries for 64-bit Linux and Darwin
 - [ ] Upload DEB file
 - [ ] Publish release using Github UI
