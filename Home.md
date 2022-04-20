@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 If you're looking for documentation, that's online [over here](https://tinygo.org).
 
 Also, look at the sidebar for some random notes on TinyGo.
