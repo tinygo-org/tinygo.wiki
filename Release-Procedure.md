@@ -16,6 +16,7 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Update Fedora package repo https://apps.fedoraproject.org/packages/tinygo update or message @QuLogic
 - [ ] Update installation links in the documentation
 - [ ] Update Arch package update or message @johanbrandhorst for https://aur.archlinux.org/packages/tinygo-bin/
+- [ ] Close all open issues tagged with the label `next-release` and remove the label from each of them when closing.
 
 - Update ecosystem packages
     - [ ] Update drivers
