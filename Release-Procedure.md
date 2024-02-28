@@ -4,10 +4,19 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Update version
 - [ ] Merge `dev` branch to `release` branch
 - [ ] Create draft release using Github UI with tag for `release` branch.
-- [ ] Upload binaries for 64-bit Linux and Darwin
-- [ ] Upload AMD DEB file
-- [ ] Upload ARM binaries for 32-bit Linux and DEB
-- [ ] Upload Windows binary file downloaded from Github
+- [ ] Upload binaries for Linux - 32bit
+    - [tinygo0.31.0.linux-arm.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.linux-arm.tar.gz)
+    - [tinygo_0.31.0_armhf.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo_0.31.0_armhf.deb)
+- [ ] Upload binaries for Linux - 64bit
+    - [tinygo0.31.0.linux-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.linux-amd64.tar.gz)
+    - [tinygo0.31.0.linux-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.linux-arm64.tar.gz)
+    - [tinygo_0.31.0_amd64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo_0.31.0_amd64.deb)
+    - [tinygo_0.31.0_arm64.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo_0.31.0_arm64.deb)
+- [ ] Upload binaries for Darwin
+    - [tinygo0.31.0.darwin-amd64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.darwin-amd64.tar.gz)
+    - [tinygo0.31.0.darwin-arm64.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.darwin-arm64.tar.gz)
+- [ ] Upload binaries for Windows
+    - [tinygo0.31.0.windows-amd64.zip](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.windows-amd64.zip)
 - [ ] Publish release using Github UI
 - [ ] Update Homebrew recipe https://github.com/tinygo-org/homebrew-tools
 - [ ] Update Docker container for release build https://github.com/tinygo-org/docker
