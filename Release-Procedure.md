@@ -4,7 +4,7 @@ This is a checklist for how to perform a release of TinyGo.
 - [ ] Update version
 - [ ] Merge `dev` branch to `release` branch
 - [ ] Create draft release using Github UI with tag for `release` branch.
-- [ ] Upload binaries for Linux - 32bit
+- [ ] Upload binaries for Linux - ARM 32bit
     - [tinygo0.31.0.linux-arm.tar.gz](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo0.31.0.linux-arm.tar.gz)
     - [tinygo_0.31.0_armhf.deb](https://github.com/tinygo-org/tinygo/releases/download/v0.31.0/tinygo_0.31.0_armhf.deb)
 - [ ] Upload binaries for Linux - 64bit
