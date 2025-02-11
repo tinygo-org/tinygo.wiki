@@ -8,12 +8,17 @@ Facilitation: @deadprogram
 Schedule:
 
 ### Next meeting 
-TinyGo Governance Meeting - Feb
+
 Monday, February 24 · 9:00 – 10:00pm
+
 Time zone: Europe/Madrid
+
 Google Meet joining info
+
 Video call link: https://meet.google.com/zqx-hsgr-ecc
+
 Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪214 735 191 9040‬#
+
 More phone numbers: https://tel.meet/zqx-hsgr-ecc?pin=2147351919040
 
 
