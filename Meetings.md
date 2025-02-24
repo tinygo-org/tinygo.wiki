@@ -1,19 +1,22 @@
 ## Monthly Meeting
 
-## [Link to meeting minute Google Docs](https://docs.google.com/document/d/1T5XACiMNeRfE1qJIVTVoBDJlSB0EHIPYRI_vrr07QU0/edit?tab=t.0)
-
 A monthly meeting for the team and any other interested participants.  
+
 Duration: 1 hour
 
 Facilitation: @deadprogram
 
+### Meeting minutes
+
+We have a cumulative document with the meeting minutes.
+
+[This is the link to meeting minute Google Doc](https://docs.google.com/document/d/1T5XACiMNeRfE1qJIVTVoBDJlSB0EHIPYRI_vrr07QU0/edit?tab=t.0)
+
 ### Next meeting 
 
-Monday, February 24 · 9:00 – 10:00pm
+#### Monday, February 24 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
 
-Time zone: Europe/Madrid
-
-Google Meet joining info
+Google Meet joining info:
 
 Video call link: https://meet.google.com/zqx-hsgr-ecc
 
