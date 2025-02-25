@@ -14,15 +14,15 @@ We have a cumulative document with the meeting minutes.
 
 ### Next meeting 
 
-#### Monday, February 24 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
+#### Monday, March 31 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
 
 Google Meet joining info:
 
-Video call link: https://meet.google.com/zqx-hsgr-ecc
+Video call link: https://meet.google.com/sxj-kexc-jrc
 
-Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪214 735 191 9040‬#
+Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪654 004 349 9113‬#
 
-More phone numbers: https://tel.meet/zqx-hsgr-ecc?pin=2147351919040
+More phone numbers: https://tel.meet/sxj-kexc-jrc?pin=6540043499113
 
 
 ### Networking SIG
