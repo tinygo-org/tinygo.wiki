@@ -8,9 +8,9 @@ Facilitation: @deadprogram
 
 ### Meeting minutes
 
-We have a cumulative document with the meeting minutes.
+We have a cumulative document with the meeting minutes and notes for each of our monthly meetings.
 
-[This is the link to meeting minute Google Doc](https://docs.google.com/document/d/1T5XACiMNeRfE1qJIVTVoBDJlSB0EHIPYRI_vrr07QU0/edit?tab=t.0)
+[This is the link to the Google Doc with meeting minutes](https://docs.google.com/document/d/1T5XACiMNeRfE1qJIVTVoBDJlSB0EHIPYRI_vrr07QU0/edit?tab=t.0)
 
 ### Next meeting 
 
