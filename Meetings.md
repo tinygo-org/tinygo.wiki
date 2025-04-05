@@ -14,16 +14,15 @@ We have a cumulative document with the meeting minutes and notes for each of our
 
 ### Next meeting 
 
-#### Monday, March 31 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
+#### Monday, April 28 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
 
-Google Meet joining info:
+Google Meet joining info
 
-Video call link: https://meet.google.com/sxj-kexc-jrc
+Video call link: https://meet.google.com/udj-yjqz-kqo
 
-Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪654 004 349 9113‬#
+Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪268 817 861 6050‬#
 
-More phone numbers: https://tel.meet/sxj-kexc-jrc?pin=6540043499113
-
+More phone numbers: https://tel.meet/udj-yjqz-kqo?pin=2688178616050
 
 ### Networking SIG
 
