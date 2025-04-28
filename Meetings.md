@@ -14,7 +14,8 @@ We have a cumulative document with the meeting minutes and notes for each of our
 
 ### Next meeting 
 
-#### Monday, April 28 · 9:00 – 10:00pm (Time zone: Europe/Madrid)
+#### POSTPONED ~Monday, April 28 · 9:00 – 10:00pm~ (Time zone: Europe/Madrid)
+New date to be set soon.
 
 Google Meet joining info
 
