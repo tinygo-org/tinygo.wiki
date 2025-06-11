@@ -20,18 +20,17 @@ We have a cumulative document with the meeting minutes and notes for each of our
 
 ### Next TinyGo Monthly Meeting
 
-Tuesday, May 27 · 9:00 – 10:00pm
+Monday, June 30 · 9:00 – 10:00pm
 
 Time zone: Europe/Madrid
 
 Google Meet joining info
 
-Video call link: https://meet.google.com/idv-noqc-txf
+Video call link: https://meet.google.com/nfo-iyuv-fzj
 
-Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪523 156 781 8742‬#
+Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪295 517 242 1520‬#
 
-More phone numbers: https://tel.meet/idv-noqc-txf?pin=5231567818742
-
+More phone numbers: https://tel.meet/nfo-iyuv-fzj?pin=2955172421520
 
 ### Networking SIG
 
@@ -41,5 +40,5 @@ Duration: 1 hour
 Facilitation: @deadprogram
 Schedule:
 
-Next meeting - TBD in Dec. 2024
+Next meeting - TBD in July 2025
 First meeting - Nov. 18, 2024
