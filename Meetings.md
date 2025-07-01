@@ -20,17 +20,15 @@ We have a cumulative document with the meeting minutes and notes for each of our
 
 ### Next TinyGo Monthly Meeting
 
-Monday, June 30 · 9:00 – 10:00pm
+Monday, July 28 · 9:00 – 10:00pm
 
 Time zone: Europe/Madrid
 
 Google Meet joining info
 
-Video call link: https://meet.google.com/nfo-iyuv-fzj
+Video call link: https://meet.google.com/awz-kiuy-gjd
 
-Or dial: ‪(ES) +34 910 48 95 10‬ PIN: ‪295 517 242 1520‬#
-
-More phone numbers: https://tel.meet/nfo-iyuv-fzj?pin=2955172421520
+Phone numbers: https://tel.meet/awz-kiuy-gjd?pin=3589201594732
 
 ### Networking SIG
 
