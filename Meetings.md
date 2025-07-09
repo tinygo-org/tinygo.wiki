@@ -30,13 +30,18 @@ Video call link: https://meet.google.com/awz-kiuy-gjd
 
 Phone numbers: https://tel.meet/awz-kiuy-gjd?pin=3589201594732
 
-### Networking SIG
+## Networking SIG
 
-There is also a sub-group for networking in TinyGo.
+There is also a sub-group for networking in TinyGo. This includes Bluetooth, WiFi, LoraWAN, and anything else related to network use in TinyGo.
 
-Duration: 1 hour  
-Facilitation: @deadprogram
-Schedule:
+### Next meeting
 
-Next meeting - TBD in July 2025
-First meeting - Nov. 18, 2024
+Monday, July 14 · 9:00 – 10:00pm
+
+Time zone: Europe/Madrid
+
+Google Meet joining info
+
+Video call link: https://meet.google.com/sgq-urej-uow
+
+Phone numbers: https://tel.meet/sgq-urej-uow?pin=7813885658013
