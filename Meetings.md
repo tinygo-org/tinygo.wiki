@@ -18,7 +18,7 @@ https://groups.google.com/g/tinygo-core
 
 ### Next TinyGo Monthly Meeting
 
-Monday, July 28 · 9:00 – 10:00pm
+Monday, August 25 · 9:00 – 10:00pm
 
 Time zone: Europe/Madrid
 
@@ -38,7 +38,7 @@ There is also a sub-group for networking in TinyGo. This includes Bluetooth, WiF
 
 ### Next meeting
 
-Monday, July 14 · 9:00 – 10:00pm
+Monday, August 11 · 9:00 – 10:00pm
 
 Time zone: Europe/Madrid
 
