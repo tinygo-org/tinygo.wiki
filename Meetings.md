@@ -18,15 +18,7 @@ https://groups.google.com/g/tinygo-core
 
 ### Next TinyGo Monthly Meeting
 
-Monday, August 25 · 9:00 – 10:00pm
-
-Time zone: Europe/Madrid
-
-Google Meet joining info
-
-Video call link: https://meet.google.com/awz-kiuy-gjd
-
-Phone numbers: https://tel.meet/awz-kiuy-gjd?pin=3589201594732
+Last Monday of each month. Join the Google Group to be automatically invited.
 
 ## Networking SIG
 
@@ -38,12 +30,4 @@ There is also a sub-group for networking in TinyGo. This includes Bluetooth, WiF
 
 ### Next meeting
 
-Monday, August 11 · 9:00 – 10:00pm
-
-Time zone: Europe/Madrid
-
-Google Meet joining info
-
-Video call link: https://meet.google.com/sgq-urej-uow
-
-Phone numbers: https://tel.meet/sgq-urej-uow?pin=7813885658013
+Takes place the second Monday of each month.
